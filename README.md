@@ -16,7 +16,7 @@ Welcome to the **IPL Analysis Dashboard**, a complete Power BI project that visu
 ## 📦 Resources & Downloads
 
 - 📁 [Download PBIX File & Assets](https://topmate.io/data_tutorials/1595934)  
-- 📂 [Raw IPL Dataset (Google Drive)](https://drive.google.com/drive/folder/...) *(Replace with full link)*  
+- 📂 [Raw IPL Dataset (Google Drive)](https://drive.google.com/drive/folders/1OS0t10CvR_SgLB-DpqoLHCOr66dIIxO7)  
 - 📘 [Data Tutorials Portfolio](https://topmate.io/data_tutorials)  
 - 🎓 [Odin School Data Science Elite Course](https://www.0din.link/b8VS0PctT)
 
