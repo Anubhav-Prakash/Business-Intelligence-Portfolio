@@ -4,16 +4,9 @@
 
 ---
 
-Welcome to the **IPL Analysis Dashboard**, a complete Power BI project that **visualizes 18 seasons** of **Indian Premier League** data—from **2008 to 2025**. This end-to-end solution demonstrates advanced data modeling, DAX, and interactive storytelling, making it ideal for aspiring data analysts, sports enthusiasts, and Power BI learners.
+Analyzed 18 seasons of IPL match and player data (2008–2025), identifying a 65% surge in scoring aggression (sixes per match) and key championship-conversion drivers by combining Excel data preparation with an interactive Power BI model.
 
 > 🔗 _All hyperlinks in this README lead to specific, verified webpages or resources for direct access to tutorials, datasets, and downloads._
-
----
-
-## 🎥 Project Walkthrough
-
-- 📺 [IPL Analysis in Power BI | Full Tutorial by Data Tutorials](https://www.youtube.com/watch?v=XCTsc_Jevz8)  
-  Covers everything from importing raw data to building a polished dashboard with drillthroughs, slicers, and KPIs.
 
 ---
 
@@ -78,6 +71,9 @@ IPL_Analysis_2008_2025/
 
 ## 🏆 Season-wise Winners & Runners-up  Summary (2008–2025)
 
+<details>
+<summary>Click to view full Season-wise Summary Table (2008–2025)</summary>
+
 | Year | 6's | 4's | Total Matches | Total Teams | 100's | 50's | Total Venues | Winner | Runner-Up |
 |------|-----|-----|---------------|-------------|-------|------|--------------|--------|-----------|
 | 2008 | 623 | 1703 | 58 | 8 | 6 | 83 | 9 | RR | CSK |
@@ -98,6 +94,9 @@ IPL_Analysis_2008_2025/
 | 2023 | 1124 | 2175 | 74 | 10 | 12 | 141 | 12 | CSK | GT |
 | 2024 | 1261 | 2175 | 71 | 10 | 14 | 128 | 13 | KKR | SH |
 | 2025 | 1296 | 2251 | 74 | 10 | 9 | 143 | 14 | RCB | PK |
+
+</details>
+
 
 **Team abbreviations:** RR = Rajasthan Royals, CSK = Chennai Super Kings, SH = Sunrisers Hyderabad / Deccan Chargers, RCB = Royal Challengers Bengaluru, MI = Mumbai Indians, KKR = Kolkata Knight Riders, PK = Punjab Kings, RPS = Rising Pune Supergiant, DC = Delhi Capitals, GT = Gujarat Titans
 
@@ -121,6 +120,7 @@ IPL_Analysis_2008_2025/
 
 ## 🧠 Skills Demonstrated
 
+- ✅ Microsoft Excel
 - ✅ Power Query for data cleaning and transformation  
 - ✅ Advanced DAX (e.g., `CALCULATE`, `RANKX`, `SWITCH`)  
 - ✅ Data modeling with multiple related tables  
