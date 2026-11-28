@@ -3,6 +3,9 @@ A vibrant showcase of data analytics craftsmanship with Power BI as the canvas. 
 
 # 📊 Sales Forecasting & Analysis Dashboard — Power BI Project
 
+<img width="1305" height="735" alt="image" src="https://github.com/user-attachments/assets/2732be40-304d-492e-926b-6c1e6a3a665d" />
+
+
 A dynamic and interactive Power BI dashboard that analyzes sales data across regions, categories, products, and time. Now enhanced with predictive analytics for smarter decision-making. Packed with compelling visuals, calculated KPIs, and insightful recommendations tailored for business impact.
 
 ---
