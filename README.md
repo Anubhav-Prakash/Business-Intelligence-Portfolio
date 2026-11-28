@@ -1,5 +1,9 @@
 # 🏏 IPL Analysis Dashboard (2008–2025) – Power BI Portfolio Project
 
+<img width="1292" height="728" alt="image" src="https://github.com/user-attachments/assets/5495f73f-7bd0-4221-85e2-cce93cb4b6f4" />
+
+---
+
 Welcome to the **IPL Analysis Dashboard**, a complete Power BI project that **visualizes 18 seasons** of **Indian Premier League** data—from **2008 to 2025**. This end-to-end solution demonstrates advanced data modeling, DAX, and interactive storytelling, making it ideal for aspiring data analysts, sports enthusiasts, and Power BI learners.
 
 > 🔗 _All hyperlinks in this README lead to specific, verified webpages or resources for direct access to tutorials, datasets, and downloads._
