@@ -4,7 +4,7 @@
 
 ---
 
-Analyzed 18 seasons of IPL match and player data (2008–2025), identifying a 65% surge in scoring aggression (sixes per match) and key championship-conversion drivers by combining Excel data preparation with an interactive Power BI model.
+**Analyzed 18 seasons** of **IPL match** and **player** data **(2008–2025)**, identifying a **65% surge** in **scoring aggression** **(sixes per match)** and key championship-conversion drivers by combining Excel data preparation with an interactive **Power BI model**.
 
 > 🔗 _All hyperlinks in this README lead to specific, verified webpages or resources for direct access to tutorials, datasets, and downloads._
 
