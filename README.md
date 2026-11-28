@@ -36,11 +36,9 @@ This repository serves as a central hub showcasing multiple real-world projects,
 
 ## 🚀 Featured Projects
 
-### 1. IPL Analysis
-
-- **Goal:** Analyze IPL match data and social media engagement to uncover team performance and fan trends.  
-- **Skills:** Power BI dashboard design, social media metrics, visualization, storytelling  
-- **Branch:** `IPL-(-2008-2025-)-Analysis`
+### 1. [IPL Performance & Strategy Analysis (2008–2025)](./01-IPL-Analysis/)
+* **Impact:** Analyzed 18 seasons of IPL match and player data, surfacing a **65% surge in sixes per match** and key championship-conversion drivers (MI's 5-for-6 finals win rate vs. CSK's 5-for-10) by combining Excel data prep with an interactive Power BI model.
+* **Core Skills:** Power BI, Microsoft Excel, Data Modeling, DAX, KPI Analysis
 
 ---
 
