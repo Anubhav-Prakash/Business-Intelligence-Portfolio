@@ -9,26 +9,27 @@ This repository serves as a central hub showcasing multiple real-world projects,
 
 1. [IPL Analysis](#1-ipl-analysis)  
    `IPL-(-2008-2025-)-Analysis`
+   - https://github.com/Anubhav-Prakash/Business-Intelligence-Portfolio/tree/IPL-(-2008-2025-)-Analysis
 
-2. [Gaming Platform Analysis](#2-gaming-platform-analysis)  
+3. [Gaming Platform Analysis](#2-gaming-platform-analysis)  
    `Gaming-Platform-Analysis`
 
-3. [Office Supplies Sales Project](#3-office-supplies-sales-project)  
+4. [Office Supplies Sales Project](#3-office-supplies-sales-project)  
    `Office-Supplies-Sales`
 
-4. [Spotify Analysis](#4-spotify-analysis)  
+5. [Spotify Analysis](#4-spotify-analysis)  
    `Spotify-Analysis`
 
-5. [ISRO Space Missions Analysis](#5-isro-space-missions-analysis)  
+6. [ISRO Space Missions Analysis](#5-isro-space-missions-analysis)  
    `ISRO-Space-Missions-Analysis`
 
-6. [Flipkart Analysis](#6-flipkart-analysis)  
+7. [Flipkart Analysis](#6-flipkart-analysis)  
    `Flipkart-Analysis`
 
-7. [Mobile Phone Sales Analysis](#7-mobile-phone-sales-analysis)  
+8. [Mobile Phone Sales Analysis](#7-mobile-phone-sales-analysis)  
    `Mobile-Phone-Sales-Analysis`
 
-8. [Global Air Pollution Analysis](#8-global-air-pollution-analysis)  
+9. [Global Air Pollution Analysis](#8-global-air-pollution-analysis)  
    `Global-Air-Pollution-Analysis`
 
 ---
