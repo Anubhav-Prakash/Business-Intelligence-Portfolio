@@ -37,7 +37,7 @@ This repository serves as a central hub showcasing multiple real-world projects,
 
 ### 1. [IPL Performance & Strategy Analysis (2008–2025)]
  (https://github.com/Anubhav-Prakash/Business-Intelligence-Portfolio/tree/IPL-(-2008-2025-)-Analysis)
-* **Impact:** Analyzed 18 seasons of IPL match and player data, surfacing a **65% surge in sixes per match** and key championship-conversion drivers (MI's 5-for-6 finals win rate vs. CSK's 5-for-10).
+* **Impact:** Analyzed **18 seasons** of IPL match and player data, surfacing a **65% surge in sixes per match** and key championship-conversion drivers (MI's 5-for-6 finals win rate vs. CSK's 5-for-10).
 * **Core Skills:** Power BI, Microsoft Excel, Data Modeling, DAX, KPI Analysis
 
 ---
