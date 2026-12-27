@@ -69,6 +69,18 @@ IPL_Analysis_2008_2025/
 
 ---
 
+## 🧮 SQL Queries
+
+The supporting SQL queries cover season summaries, team and player statistics, and championship records.
+
+<p align="center">
+  <img src="./SQL%20Queries%20Screenshot.png" alt="SQL queries used for the IPL analysis" width="955">
+</p>
+
+- [View the SQL queries](./IPL_Analysis_Queries.sql)
+
+---
+
 ## 🏆 Season-wise Winners & Runners-up  Summary (2008–2025)
 
 <details>
