@@ -134,6 +134,7 @@ IPL_Analysis_2008_2025/
 
 - ✅ Microsoft Excel
 - ✅ Power Query for data cleaning and transformation  
+- ✅ SQL for data querying, joins, filtering, and aggregation
 - ✅ Advanced DAX (e.g., `CALCULATE`, `RANKX`, `SWITCH`)  
 - ✅ Data modeling with multiple related tables  
 - ✅ UX design with bookmarks, tooltips, and drillthroughs  
