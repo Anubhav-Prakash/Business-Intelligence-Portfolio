@@ -133,6 +133,7 @@ IPL_Analysis_2008_2025/
 ## 🧠 Skills Demonstrated
 
 - ✅ Microsoft Excel
+- ✅ Microsoft SQL
 - ✅ Power Query for data cleaning and transformation  
 - ✅ Advanced DAX (e.g., `CALCULATE`, `RANKX`, `SWITCH`)  
 - ✅ Data modeling with multiple related tables  
