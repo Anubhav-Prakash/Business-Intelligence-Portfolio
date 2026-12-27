@@ -37,7 +37,7 @@ This repository serves as a central hub showcasing multiple real-world projects,
 
 ## 1. [IPL Performance & Strategy Analysis (2008–2025)](https://github.com/Anubhav-Prakash/Business-Intelligence-Portfolio/tree/IPL-(-2008-2025-)-Analysis)
 - *Impact:* Analyzed *18 seasons* of IPL match and player data (278K+ ball-by-ball records across 4 relational tables), surfacing a *63% surge in sixes per match*, championship-conversion drivers (MI's 5-for-6 finals win rate vs. CSK's 5-for-10), dynamic season-filtered champion/runner-up logos, Orange/Purple Cap leaders, and an automated league points table.
-- *Core Skills:* Power BI, Microsoft Excel, Power Query, Data Modeling (Active & Inactive Relationships), DAX (`USERELATIONSHIP`, `LOOKUPVALUE`, `SUMMARIZE`), Dynamic Image URLs, KPI Analysis
+- *Core Skills:* Power BI, Microsoft Excel, SQL, Power Query, Data Modeling (Active & Inactive Relationships), DAX (`USERELATIONSHIP`, `LOOKUPVALUE`, `SUMMARIZE`), Dynamic Image URLs, KPI Analysis
 
 ## 2. [Gaming Platform Analysis](https://github.com/Anubhav-Prakash/Business-Intelligence-Portfolio/tree/Gaming-Platform-Analysis)
 - *Impact:* Built a two-page retail gaming dashboard (*1980–2020*, 31 console platforms) tracking *$8.82B+ in global sales* across North America ($4.33B), Europe, Japan, and other regions—featuring Top-N platform and publisher breakdowns, decade-level best-sellers, and an interactive image-based console slicer.
